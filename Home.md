@@ -1,10 +1,21 @@
-## 2022년 7월 스터디
+# 2022년 7월 스터디
 
-### section2
+## section2
 > 예제1
 
 > 예제2
 
-### section4
+## section4
 > 예제1
+
+
+### **node list**
+
+노드 리스트는 **queryselectorAll()** 메소드나 childNode 프로퍼티의 값으로 반환되는 객체
+
+이 객체는 HTML 문서와 같은 순서로 문서 내의 모든 노드를 리스트 형태로 저장
+
+_***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷한 객체인 nodeList를 반환합니다. 반환객체가 nodeList이기에 for문 또는 forEach문을 사용합니다._
+
+
 
