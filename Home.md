@@ -10,21 +10,27 @@
 <br>
 <br>
 
-### **Javascript class**
-
+### Javascript Class
 
 ***
 추가
 
 **Element.classList.add**
-<br><br>
+<br>
+<br>
 삭제
 
 **Element.classList.remove**
-<br><br>
+<br>
+<br>
 토글
 
 **Element.classList.toggle**
+<br>
+<br>
+hasClass()
+
+=**.classList.contains**
 <br>
 <br>
 <br>
