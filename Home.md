@@ -44,6 +44,13 @@ hasClass()
 이 객체는 HTML 문서와 같은 순서로 문서 내의 모든 노드를 리스트 형태로 저장
 
 _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷한 객체인 nodeList를 반환합니다. 반환객체가 nodeList이기에 for문 또는 forEach문을 사용합니다._
+<br>
+<br>
+
+
+### **Javascript 높이, 너비**
+
+***
 
 
 
