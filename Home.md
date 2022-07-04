@@ -51,8 +51,12 @@ _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷
 ### **Javascript 높이, 너비**
 
 ***
-1. offsetWidth, offsetHeight<br>
-padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)
+1. **offsetWidth, offsetHeight**<br>
+padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)<br><br>
+2. **clientWidth, clientHeight**
+컨텐츠 높, 너비과 padding 값만 적용한다.(offsetWidth, offsetHeight에서 border만 포함x) <br><br>
+3. **scrollWidth, scrollHeight**
+컨텐츠 안에 숨겨진 스크롤 영역까지 계산한다.
 
 
 
