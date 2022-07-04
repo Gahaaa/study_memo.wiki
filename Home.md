@@ -13,9 +13,9 @@
 ***
 1. **offsetWidth, offsetHeight**<br>
 padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)<br><br>
-2. **clientWidth, clientHeight**
+2. **clientWidth, clientHeight**<br>
 컨텐츠 높, 너비과 padding 값만 적용한다.(offsetWidth, offsetHeight에서 border만 포함x) <br><br>
-3. **scrollWidth, scrollHeight**
+3. **scrollWidth, scrollHeight**<br>
 컨텐츠 안에 숨겨진 스크롤 영역까지 계산한다.<br><br>
 
 
