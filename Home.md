@@ -8,6 +8,17 @@
 ## section4
 > 예제1<br>
 
+### **Javascript 높이, 너비**
+
+***
+1. **offsetWidth, offsetHeight**<br>
+padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)<br><br>
+2. **clientWidth, clientHeight**
+컨텐츠 높, 너비과 padding 값만 적용한다.(offsetWidth, offsetHeight에서 border만 포함x) <br><br>
+3. **scrollWidth, scrollHeight**
+컨텐츠 안에 숨겨진 스크롤 영역까지 계산한다.<br><br>
+
+
 
 ### Javascript ClassList
 
@@ -44,19 +55,9 @@
 이 객체는 HTML 문서와 같은 순서로 문서 내의 모든 노드를 리스트 형태로 저장
 
 _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷한 객체인 nodeList를 반환합니다. 반환객체가 nodeList이기에 for문 또는 forEach문을 사용합니다._
-<br>
-<br>
 
 
-### **Javascript 높이, 너비**
 
-***
-1. **offsetWidth, offsetHeight**<br>
-padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)<br><br>
-2. **clientWidth, clientHeight**
-컨텐츠 높, 너비과 padding 값만 적용한다.(offsetWidth, offsetHeight에서 border만 포함x) <br><br>
-3. **scrollWidth, scrollHeight**
-컨텐츠 안에 숨겨진 스크롤 영역까지 계산한다.
 
 
 
