@@ -6,28 +6,28 @@
 > 예제2
 
 ## section4
-> 예제1
-<br>
+> 예제1<br>
+
 
 ### Javascript ClassList
 
 ***
-추가
+1. 추가
 **Element.classList.add**
-<br>
-<br>
-삭제
+
+
+2. 삭제
 **Element.classList.remove**
-<br>
-<br>
-토글
+
+
+3. 토글
 **Element.classList.toggle**
-<br>
-<br>
-hasClass()
+
+
+4. hasClass()
 =**.classList.contains**
-<br>
-<br>
+
+
 
 
 [classList 더 보기](https://velog.io/@moonsemi1230/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%8A%A4%ED%84%B0%EB%94%94Review-classList)
@@ -51,6 +51,8 @@ _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷
 ### **Javascript 높이, 너비**
 
 ***
+1. offsetWidth, offsetHeight<br>
+padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)
 
 
 
