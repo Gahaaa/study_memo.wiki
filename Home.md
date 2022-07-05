@@ -3,7 +3,23 @@
 ## section2
 > 예제1
 
-> 예제2
+> 예제2<br>
+### **forEach문**
+
+
+***
+foreach 반복문은 오직 Array 객체에서만 사용가능<br>
+3개의 인수를 가지는 콜백 함수가 존재<br><br>
+array.forEach(callback(**currentElement, index, array**) {
+//...로직 작성
+});<br>
+* **currentElement** : 현재 배열의 요소
+* **index** : 현재 배열 요소의 인덱스
+* **array** : 반복되는 배열(forEach문을 호출한 배열)<br><br>
+
+
+
+
 
 ## section4
 > 예제1<br>
