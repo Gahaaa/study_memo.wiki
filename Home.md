@@ -1,9 +1,24 @@
 # 2022년 7월 스터디
 
 ## section2
-> 예제1
+> 예제1<br>
+### **addEventListener()**
+
+
+***
+ele.addEventListener('click', callback, false)<br>
+* 이벤트 타입
+* 콜백함수
+* 이벤트 버블(false), 이벤트 캡처(true)<br><br>
+
+_Capturing : 이벤트가 발생한 target element의 최상위 부모부터 target element까지 순차적으로 내려오면서 이벤트가  전달_<br>
+_Bubbling : 이벤트가 발생한 target element부터 최상위 부모까지 순차적으로 올라가면서 이벤트가 전달되는 방식_<br>
 
 > 예제2<br>
+### **Array.from()**
+
+
+***
 ### **forEach문**
 
 
