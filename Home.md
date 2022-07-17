@@ -92,6 +92,26 @@ padding, border 값을 포함한 컨텐츠의 높이(margin 포함x)<br><br>
 
 _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷한 객체인 nodeList를 반환합니다. 반환객체가 nodeList이기에 for문 또는 forEach문을 사용합니다._
 
+<br>
+<br>
+
+## section5
+<br>
+
+### getBoundingClientRect()
+
+***
+
+뷰포트를 기준으로 요소의 크기와 위치를 반환한다.(위치 정보를 [DOMRect] 객체로 제공)
+
+<br>
+<br>
+
+### addEventListener() wheel이벤트와 scroll이벤트 차이점
+
+
+
+
 
 
 
