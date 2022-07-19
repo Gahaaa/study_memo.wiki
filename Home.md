@@ -110,6 +110,36 @@ _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷
 ### addEventListener() wheel이벤트와 scroll이벤트
 
 ***
+**wheel이벤트**
+<br>
+
+1. 사용자가 마우스 휠을 돌릴때 이벤트를 발생시킨다.
+2. 현재 파이어폭스 브라우저를 제외한 모든 브라우저가 mousewheel 이라는 이름으로 이벤트를 지원한다.
+파이어폭스는 DOMMouseScroll 이벤트가 대신한다.
+3. DOM level 3에서는 wheel 이라는 이름으로 이벤트를 제안한다.
+4. mousewheel 이벤트 핸들러의 이벤트 객체에는 wheelDelta 프로퍼티가 존재한다.
+5. wheelDelta 프로퍼티는 마우스휠이 얼마나 회전했는지 나타낸다.
+6. 윗쪽으로 한칸 돌리면 wheelDelta의 값은 120 delta, 아랫쪽으로 한칸 돌리면 -120 delta
+7. 사파리와 크롬은 wheelDeltaX, wheelDeltaY(회전축이 두개일때 가로로 휠을 돌렸을때, 세로로 돌렸을때)를 지원한다. wheelDelta == wheelDeltaY
+8. 파이어폭스에서는 wheelDelta를 대신하여 detail 프로퍼티를 사용한다. detail에 -30을 곱해야 wheelDelta와 값이 같아진다.
+9. Dom level 3의 wheel 이벤트 핸들러의 이벤트 객체는 deltaX, deltaY, deltaZ 프로퍼티를 갖는다. mouseWheel 이벤트의 값과 부호 방향을 맞추려면 프로퍼티 값에 -120을 곱해야 한다.
+10. mouseWheel 이벤트를 사용하여 문서를 컨트롤 할 경우, 스크롤 양이나 방향을 컨트롤 할 수 있는 장점이 있으나, 현 시점에서 브라우저 별 분기처리가 필요하고, 향후 DOM level 3에서 이벤트 이름이 바뀔 가능성이 있다.
+<br>
+<br>
+
+**스크롤 이벤트**
+<br>
+
+1. 뷰포트와 문서의 크기의 차이로 인해 스크롤바가 발생한다.
+2. scrollLeft, scrollTop 프로퍼티가 있다.
+3. 위의 두 프로퍼티는 요소의 스크롤바의 위치를 반환한다.
+4. document.documentElement에서 scrollLeft, scrollTop 프로퍼티를 이용하려면 문서의 "body" 요소에서 불러와야 한다.
+5. 문서의 위치를 이동해야 할때 window객체의 scrollTo() 혹은 scroll() 메서드를 이용하여 스크롤바를 컨트롤 할 수 있다.
+6. window 객체에는 scrollBy(), scrollTo(), scroll(), scrollWidth(), scrollHeight(), scrollIntoVIew()등의 메서드가 있다.
+7. scrollBy() : scroll() 혹은 scrollTo()와 비슷하지만, 전달인자를 현재 스크롤바 오프셋에 더하여 이동시킨다.
+8. scroll(),scrollTo() : 전달인자의 오프셋으로 스크롤바를 이동시킨다.
+9. scrollWidth(), scrollHeight() : 요소에 내용 영역과 패딩, overflow:hidden 되어 가려진 내용을 합친 크기 [scrollWidth()](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollWidth), [scrollHeight()](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollHeight)
+10. scrollIntoView() : 호출한 요소가 뷰포트 안에 노출되도록 보장한다. 전달인자는 true, false 이며, 기본값은 true 이다. 뷰포트 상단에 요소의 상단 가장자리를 가능한 붙인다. false는 하단 가장자리를 붙인다. 앵커 링크를 이용하는 경우와 동작이 비슷하다.
 
 
 
