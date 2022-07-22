@@ -141,6 +141,57 @@ _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷
 9. scrollWidth(), scrollHeight() : 요소에 내용 영역과 패딩, overflow:hidden 되어 가려진 내용을 합친 크기 [scrollWidth()](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollWidth), [scrollHeight()](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollHeight)
 10. scrollIntoView() : 호출한 요소가 뷰포트 안에 노출되도록 보장한다. 전달인자는 true, false 이며, 기본값은 true 이다. 뷰포트 상단에 요소의 상단 가장자리를 가능한 붙인다. false는 하단 가장자리를 붙인다. 앵커 링크를 이용하는 경우와 동작이 비슷하다.
 
+## section6
+> step2
+<br>
+
+### string()
+
+***
+**sting** 문자열 선언
+
+`let todayDate = String(date.getFullYear()) + String(date.getMonth() + 1) + String(date.getDate());`
+
+**string.indexOf(searchvalue, position)**
+
+```
+const str = "abab";
+
+document.writeln(str.indexOf('ab')); // 0
+document.writeln(str.indexOf('ba')); // 1
+document.writeln(str.indexOf('abc')); // -1
+document.writeln(str.indexOf('AB')); // -1
+```
+<br>
+
+### string()
+*** 
+
+**string.split(separator, limit)**
+
+문자열을 'separator'로 잘라서, 'limit' 크기 이하의 배열에 잘라진 문자열을 저장하여 리턴합니다.
+
+<br>
+
+1. 파라미터 입력 안 했을시
+> 문자열 전체를 length 1인 배열에 담아서 리턴
+
+2. separator=" "
+> eparator로 " "(스페이스)를 지정하면, 문자열을 구분자로 잘라서각각의 잘라진 조각들을 배열에 저장하여 리턴
+
+3. separator=""
+> 문자열을 각각의 문자별로 잘라서, 한 글자씩(공백 포함) 배열에 저장하여 리턴
+
+4. 특정 구분자로 잘라서 배열에 담기
+> .split(","); ,기준으로 배열에 저장하여 리턴
+
+
+
+
+
+
+
+
 
 
 
