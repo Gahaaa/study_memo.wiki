@@ -185,6 +185,15 @@ document.writeln(str.indexOf('AB')); // -1
 4. 특정 구분자로 잘라서 배열에 담기
 * .split(","); ,기준으로 배열에 저장하여 리턴
 
+<br>
+
+### transition{}
+*** 
+
+
+
+
+
 
 
 
