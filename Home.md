@@ -164,8 +164,6 @@ document.writeln(str.indexOf('AB')); // -1
 ```
 <br>
 
-### string()
-*** 
 
 **string.split(separator, limit)**
 
