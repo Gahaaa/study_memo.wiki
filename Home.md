@@ -188,15 +188,18 @@ document.writeln(str.indexOf('AB')); // -1
 
 <br>
 
-### transition{}
+### transition
 *** 
+
+transition:property duration delay timing-function
 
 |트렌지션 속성|설명|
 |------|---|
 |transition-property|변화를 적용할 CSS속성을 지정|
 |transition-duration|변화가 시작된 시점부터 끝날 시점까지의 시간을 지정|
-|transition-timing-function|변화 속도의 패턴을 지정|
 |transition-delay|변화를 시작할 시간 지정|
+|transition-timing-function|변화 속도의 패턴을 지정|
+
 
 ![property](https://t1.daumcdn.net/cfile/tistory/2513394A54FE935B26)
 ![property](https://t1.daumcdn.net/cfile/tistory/21698F4A54FE935B0A)
