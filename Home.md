@@ -191,7 +191,7 @@ document.writeln(str.indexOf('AB')); // -1
 ### transition
 *** 
 
-transition:property duration delay timing-function
+**transition:property duration delay timing-function**
 
 |트렌지션 속성|설명|
 |------|---|
@@ -203,6 +203,32 @@ transition:property duration delay timing-function
 
 ![property](https://t1.daumcdn.net/cfile/tistory/2513394A54FE935B26)
 ![property](https://t1.daumcdn.net/cfile/tistory/21698F4A54FE935B0A)
+
+<br>
+
+### 접두사(prefix)
+***
+
+transition/transform/border-radius/text-shadow/box-shadow/background:linear-gradient 등에 사용
+
+|접두사|설명|
+|------|---|
+|-webkit-|사파리, 크롬 - 웹키트 방식 브라우저용|
+|-moz-|모질라, 파이어폭스 - 게코 방식 브라우저용|
+|-o-|오페라 브라우저|
+|ms-|마이크로소프트 인터넷 익스플로러|
+
+**사용 순서** <br>
+각 브라우저 접두사를 붙인 속성을 먼저 쓰고 표준이 정해진 후 사용할 **표준 속성을 맨 마지막**에 사용한다.
+
+**접두사 자동 붙이기**
+
+[prefix-free](https://projects.verou.me/prefixfree/)
+
+[autoprefixer](https://autoprefixer.github.io/)
+
+
+
 
 
 
