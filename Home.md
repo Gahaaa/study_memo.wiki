@@ -154,6 +154,9 @@ _***queryselectorAll**():동일하며 선택자를 선택하여 배열과 비슷
 
 **string.indexOf(searchvalue, position)**
 
+* 찾는 문자열이 없으면 -1을 리턴합니다.
+* 문자열을 찾을 때 대소문자를 구분합니다.
+
 ```
 const str = "abab";
 
