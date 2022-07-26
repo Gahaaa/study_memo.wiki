@@ -195,7 +195,7 @@ document.writeln(str.indexOf('AB')); // -1
 
 |트렌지션 속성|설명|
 |------|---|
-|transition-property|변화를 적용할 CSS속성을 지정|
+|transition-property|변화를 적용할 CSS속성을 지정 <br> transition-property 로 지정된 CSS 속성은 이후 변화가 있을 때마다 transition 조건에 영향을 받음|
 |transition-duration|변화가 시작된 시점부터 끝날 시점까지의 시간을 지정|
 |transition-delay|변화를 시작할 시간 지정|
 |transition-timing-function|변화 속도의 패턴을 지정|
