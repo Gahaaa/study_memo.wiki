@@ -227,6 +227,26 @@ transition/transform/border-radius/text-shadow/box-shadow/background:linear-grad
 
 [autoprefixer](https://autoprefixer.github.io/)
 
+<br>
+<br>
+
+### JavaScript typeof연산자
+*** 
+
+`typeof(variable)`
+`typeof variable`
+
+ariable에는 데이터 또는 변수가 들어감
+
+* undefined : 변수가 정의되지 않거나 값이 없을 때
+* number : 데이터 타입이 수일 때
+* string : 데이터 타입이 문자열일 때
+* boolean : 데이터 타입이 불리언일 때
+* object : 데이터 타입이 함수, 배열 등 객체일 때
+* function : 변수의 값이 함수일 때
+* symbol : 데이터 타입이 심볼일 때
+
+
 
 
 
