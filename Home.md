@@ -246,6 +246,30 @@ ariable에는 데이터 또는 변수가 들어감
 * function : 변수의 값이 함수일 때
 * symbol : 데이터 타입이 심볼일 때
 
+## section7
+
+
+### CSS : Position sticky
+***
+
+sticky 영역의 x 또는 y 위치값이 설정한 위치에 도달하기 전까지는 **static**, 도달 이후에는 **fixed**처럼 행동
+
+<br>
+
+`필수설정`
+
+`1. top, bottom, left, right들 중에 하나이상`
+`2. Safari에서 -webkit-sticky 속성을 추가`
+
+<br>
+
+`작동 안 되는 이유`
+
+`1. overflow: hidden, overflow: scroll,overflow: auto 들어가 있으면 안 됨`
+`2. sticky 속성을 갖는 엘리먼트의 부모 노드는 반드시 height가 설정(% 동작 안 함)`
+
+
+
 
 
 
