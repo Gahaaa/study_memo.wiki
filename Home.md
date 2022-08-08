@@ -259,6 +259,7 @@ sticky 영역의 x 또는 y 위치값이 설정한 위치에 도달하기 전까
 `필수설정`
 
 `1. top, bottom, left, right들 중에 하나이상`
+<br>
 `2. Safari에서 -webkit-sticky 속성을 추가`
 
 <br>
@@ -266,6 +267,7 @@ sticky 영역의 x 또는 y 위치값이 설정한 위치에 도달하기 전까
 `작동 안 되는 이유`
 
 `1. overflow: hidden, overflow: scroll,overflow: auto 들어가 있으면 안 됨`
+<br>
 `2. sticky 속성을 갖는 엘리먼트의 부모 노드는 반드시 height가 설정(% 동작 안 함)`
 
 
