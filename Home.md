@@ -271,6 +271,38 @@ sticky 영역의 x 또는 y 위치값이 설정한 위치에 도달하기 전까
 `2. sticky 속성을 갖는 엘리먼트의 부모 노드는 반드시 height가 설정(% 동작 안 함)`
 
 
+## section9
+
+### toFixed
+***
+
+`numObj.toFixed([소수 부분의 자릿수])`
+
+소수점 뒤에 나타날 자릿수. 0 이상 100 이하의 값을 사용가능, 
+<br>
+구현체에 따라 더 넓은 범위의 값을 지원할 수도 있음. 값을 지정하지 않으면 0을 사용함.
+
+<br>
+<br>
+
+### Canvas
+***
+
+**Canvas 화면 지우기**
+<br>
+clearRect :캔버스안에서 특정 영역을 지울 때 사용하는데, x = 0, y = 0, w = width, h = height로 설정하면 캔버스의 전체영역을 지울 수 있게됨
+`.clearRect(0, 0, imgWidth, imgHeight);`
+
+<br>
+
+**Cnavas 이미지 그리기**
+<br>
+drawImage : 이미지를 그려주기 위해 먼저 new Image 로 객체를 생성한 뒤 onload로 이미지를 로딩한 후에 캔버스에서 이미지를 그릴 수 있음
+`.drawImage(image ,canvas_x, canvas_y,canvas_width,canvas_height)`
+
+
+
+
 
 
 
