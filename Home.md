@@ -300,6 +300,10 @@ clearRect :캔버스안에서 특정 영역을 지울 때 사용하는데, x = 0
 drawImage : 이미지를 그려주기 위해 먼저 new Image 로 객체를 생성한 뒤 onload로 이미지를 로딩한 후에 캔버스에서 이미지를 그릴 수 있음
 `.drawImage(image ,canvas_x, canvas_y,canvas_width,canvas_height)`
 
+<br>
+
+## section10
+
 
 
 
